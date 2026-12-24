@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Start here — Homekind Free documentation</title><style>:root{color-scheme:light}*{box-sizing:border-box}body{margin:0;background:#faf8f3;color:#182d25;font:17px/1.7 system-ui,sans-serif}a{color:#173f35;text-underline-offset:4px}a:focus-visible{outline:3px solid #a57827;outline-offset:3px}aside{position:fixed;inset:0 auto 0 0;width:275px;overflow:auto;scrollbar-width:none;padding:32px 24px;background:#fff;border-right:1px solid #e3e7df}aside strong{font-size:28px}aside small{display:block;color:#5d6b62}nav{margin-top:28px;display:grid;gap:5px}nav a{display:block;padding:8px 12px;text-decoration:none;border-radius:8px;font-size:16px;overflow-wrap:anywhere}nav a[aria-current]{background:#edf1e8;font-weight:650}main{margin-left:275px;padding:64px 7vw;max-width:1350px}h1,h2,h3{line-height:1.25;letter-spacing:-.025em}h1{font-size:42px;margin:0 0 28px}h2{font-size:27px;margin-top:48px}p,ul,ol{max-width:80ch}li{margin:9px 0}code{font-size:.88em;background:#edf0e8;padding:3px 6px;border-radius:4px;overflow-wrap:anywhere}pre{padding:22px;background:#172e25;color:#f4f5ef;overflow:auto;border-radius:12px}pre code{background:none;padding:0;color:inherit;white-space:pre}.table-scroll{overflow:auto}table{width:100%;border-collapse:collapse;background:white}td,th{text-align:left;vertical-align:top;padding:13px 16px;border:1px solid #e3e7df}td{overflow-wrap:anywhere}footer{margin-top:64px;padding-top:24px;border-top:1px solid #e3e7df;font-size:14px;color:#5d6b62}.skip{position:absolute;left:-9999px}.skip:focus{left:20px;top:20px;z-index:5;background:white;padding:12px}@media(max-width:800px){aside{position:static;width:auto;padding:24px}nav{grid-template-columns:repeat(2,minmax(0,1fr))}main{margin:0;padding:36px 20px}h1{font-size:32px}}@media print{aside,.skip{display:none}main{margin:0;padding:0}pre{white-space:pre-wrap}}</style></head><body><a class="skip" href="#content">Skip to guide</a><aside><strong>homekind.</strong><small>Free edition · v1.0.0</small><nav aria-label="Documentation"><a href="README.html" aria-current="page">Start here</a><a href="docs/CUSTOMIZATION.html" >Customize your site</a><a href="docs/DEPLOYMENT.html" >Build and deploy</a><a href="docs/EDITIONS.html" >Free and Pro</a><a href="docs/PRO-FEATURES.html" >Pro features</a><a href="docs/ASSET-LICENSES.html" >Image credits</a><a href="docs/THIRD-PARTY-NOTICES.html" >Dependencies</a><a href="docs/THIRD-PARTY-LICENSE-TEXTS.html" >Third-party license texts</a><a href="CHANGELOG.html" >Changelog</a></nav></aside><main id="content"><h1>Homekind Free</h1>
+<p>A responsive home services website built with Next.js, React, TypeScript and Tailwind CSS. Start with one homepage, a searchable service catalog, five service detail pages, pricing, company information, area lookup, sample reviews, FAQs, contact and service request forms, privacy and terms pages.</p>
+<h2>Try the included website</h2>
+<p>With Node.js 22 or later installed, open a terminal in the extracted project and run the following command. The included static export needs no npm installation to preview.</p>
+<pre><code>npm run preview</code></pre>
+<p>Open <a href="http://127.0.0.1:4180/">the local preview</a>. Use the ZIP checker with <code>78701</code>, select a service, choose a preferred date and enter fictional contact details. Review your summary or start again. The forms send no data, create no appointments and clear the summary on refresh. This demo has no backend.</p>
+<p>Choose <strong>Explore demo</strong> to compare the customer, admin and technician dashboards. Links marked <strong>Pro</strong> open local screenshot previews. Select a screenshot to enlarge it or <strong>Get Homekind Pro</strong> to visit Wrapmarket.</p>
+<p>Use the text size control to adjust reading size and spacing. The sun or moon switches appearance. These preferences are the only values saved by the template in local storage. Service and ZIP preselection can appear in the page URL.</p>
+<h2>Develop locally</h2>
+<p>Install Node.js 22 or later and npm. Internet access is needed to install packages.</p>
+<pre><code>npm ci
+npm run dev</code></pre>
+<p>Open the URL printed in your terminal. Run <code>npm run build</code> after editing to refresh the static files. Use the <a href="docs/DEPLOYMENT.html">deployment guide</a> for testing and hosting.</p>
+<h2>Package guide</h2>
+<ul>
+<li><code>src/app</code> contains the routes, metadata and styles.</li>
+<li><code>src/lib/config.ts</code> holds brand settings, services, prices, coverage, FAQs, navigation and external links.</li>
+<li><code>src/components</code> contains the page sections, forms and reading controls.</li>
+<li><code>public/images</code> holds eight local photographs in responsive formats. The six screenshots in <code>public/previews</code> show the paid product.</li>
+<li><code>out</code> contains the static website for root hosting.</li>
+<li><code>scripts</code> and <code>tests</code> contain the build helpers and browser checks.</li>
+<li>Open <code>START-HERE.html</code> for offline guides. Run <code>npm run docs</code> after editing the Markdown sources.</li>
+</ul>
+<h2>Next steps</h2>
+<ul>
+<li><a href="docs/CUSTOMIZATION.html">Customize the website</a></li>
+<li><a href="docs/DEPLOYMENT.html">Build, test and deploy</a></li>
+<li><a href="docs/EDITIONS.html">Compare Free and Pro</a></li>
+<li><a href="docs/PRO-FEATURES.html">Explore Pro features</a></li>
+<li><a href="docs/ASSET-LICENSES.html">Image credits</a></li>
+<li><a href="docs/THIRD-PARTY-NOTICES.html">Dependency notices</a></li>
+<li><a href="docs/THIRD-PARTY-LICENSE-TEXTS.html">Third-party license texts</a></li>
+<li><a href="CHANGELOG.html">Changelog</a></li>
+</ul>
+<p>Template by <a href="https://wrapmarket.com/shop/omarfaruq">Omar Faruq</a>. <a href="https://wrapmarket.com/item/homekind-home-services-booking-next-js-template-W9R0GN213">Explore Homekind Pro</a> for the connected booking, customer, admin and technician interfaces.</p><footer>Homekind Free documentation · Template by <a href="https://wrapmarket.com/shop/omarfaruq" target="_blank" rel="noopener noreferrer">Omar Faruq</a>.</footer></main></body></html>
