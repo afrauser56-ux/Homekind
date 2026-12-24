@@ -48,4 +48,8 @@ Open the URL printed in your terminal. Run `npm run build` after editing to refr
 - [Third-party license texts](docs/THIRD-PARTY-LICENSE-TEXTS.md)
 - [Changelog](CHANGELOG.md)
 
-Template by [Omar Faruq](https://wrapmarket.com/shop/omarfaruq). [Explore Homekind Pro](https://wrapmarket.com/item/homekind-home-services-booking-next-js-template-W9R0GN213) for the connected booking, customer, admin and technician interfaces.
+Frontend based on the free Homekind template by [Omar Faruq](https://wrapmarket.com/shop/omarfaruq).
+## About this project
+I am using this home services template to practise and extend a Next.js app.
+
+**Status:** Work in progress
